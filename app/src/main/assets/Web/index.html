@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Menú</title>
+</head>
+<body>
+    <!--PAGINA PRINCIPAL-->
+
+    <!--HEADER-->
+    <header class="header">
+        <div class="header-tittle">
+            <img src="imagenes/fork_spoon.svg" alt="Icono tenedor y cuchara">
+            <h1>Menú y Pedidos</h1>
+        </div>
+        <div class="header-description">
+            <p>
+                Realiza tu pedido de manera fácil y rápida
+            </p>
+        </div>
+
+    </header>
+    <!--END HEADER-->
+
+
+    <!-- Template oculto -->
+    <template id="platillo-template">
+        <li class="menu-item">
+                <div class="menu-item__image">
+                    <img src="imagenes/platillo.jpg" alt="platillo">
+                </div>
+                <div class="menu-item__content">
+                        
+                    <div class="menu-item__name">
+                        <p class="name">Enchiladucas</p>
+                        <p class="price">$45</p>
+                    </div>
+
+                    <div class="menu-item__description">
+                        <p class="description">Tacos con carne marinada, piña y cilantro</p>
+                    </div>
+
+                    <div class="menu-item__button">
+                        <button>+ Agregar</button>
+                    </div>
+                    
+                </div>
+            </li>
+            
+    </template>
+
+    <section class="menu">
+        <!-- <h2>Menú del día</h2> -->
+        <ul class="menu-lista" id="listaMenu">
+        <!-- Aquí se insertarán las cards dinámicamente -->
+            
+            
+
+
+        </ul>
+    </section>
+
+
+
+        
+
+
+    <footer></footer>
+
+<!-- SOLUCIIONAR TEXTO NO BAJA CUANDO ES MUCHO TEXTO -->
+    <form action="" method="post" id="formPlatillo">
+        <label for="name-form"></label>
+        <input type="text" id="name-form" required>
+
+        <label for="price-form"></label>
+        <input type="text" id="price-form" required>
+
+        <label for="desc-form"></label>
+        <input type="text" id="desc-form" required>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <script src="codigo.js"></script>
+</body>
+</html>

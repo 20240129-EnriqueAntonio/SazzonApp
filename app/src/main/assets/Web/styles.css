@@ -1,0 +1,127 @@
+:root {
+  --color-principal: #fff9ec;
+  --color-Titulo: #f54a00;
+  --radio-borde: 12px;
+  --color-texto: #101828dd;
+
+}
+
+/* --- RESET GLOBAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif
+}
+
+/* --- BASE GENERAL --- */
+html {
+  scroll-behavior: smooth; /* animación suave al hacer scroll */
+  font-size: 16px;         /* base para rem */
+}
+
+body{
+    background-color: var(--color-principal);
+}
+
+
+/* HEADER SECTION */
+
+.header{
+    text-align: center;
+    padding: 40px;
+}
+
+.header-tittle{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    
+}
+
+h1{
+    color: var(--color-Titulo);
+    font-size: 1.1rem;
+}
+
+.header-description p{
+    color: var(--color-texto);
+    font-size: 1.2rem;
+}
+
+/* END HEADER SECTION */
+
+/* MAIN SECTION */
+.menu-lista{
+    display: flex;
+
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+
+    width: 100%;
+    padding: 30px;
+}
+
+.menu-item{
+     flex: 1 1 250px;   /* crece, encoge, base mínima */
+  max-width: 450px;  /* para que no se estire demasiado */
+
+    background-color: #fff;
+    border: 1px solid black;
+    border-radius: var(--radio-borde);
+    overflow: hidden; /* 🔹 oculta lo que se sale de los bordes */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+
+}
+
+.menu-item__image{
+    width: 100%;        /* o el tamaño que necesites */
+    height: 100px;
+    overflow: hidden;     /* 🔹 evita que sobresalga la imagen */
+}
+.menu-item__image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;    /* ✅ recorta la imagen manteniendo proporción */
+    display: block;
+}
+
+.menu-item__content{
+    padding: 20px 20px 0 20px;
+}
+
+.menu-item__name{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    
+}
+.menu-item__description{
+    margin-bottom: 20px;
+}
+
+.menu-item__description p{
+    color: var(--color-texto);
+    
+}
+
+.menu-item__button{
+    display: flex;
+    border-top: 1px solid black;
+    padding: 30px;
+}
+
+.menu-item__button button{
+    background-color: var(--color-Titulo);
+    border-radius: 4px;
+    border: none;
+    margin: auto;
+    padding: 10px 15px;
+    color: #fff;
+}
+/* END MAIN SECTION */
